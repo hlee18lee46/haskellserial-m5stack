@@ -1,0 +1,6 @@
+cradle:
+  cabal:
+    - path: "src"
+      component: "lib:iot-boundary"
+    - path: "app"
+      component: "exe:iot-check"
