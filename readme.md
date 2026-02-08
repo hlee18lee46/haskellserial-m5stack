@@ -1,3 +1,6 @@
+# Demo
+https://youtu.be/fXAkPRBvdGk
+
 # iot-boundary
 
 Typed boundary for IoT sensor readings (NDJSON over serial).
@@ -15,8 +18,7 @@ case decodeReading lineBytes of
   Right reading -> ...
 
 
-##Demo
-https://youtu.be/fXAkPRBvdGk
+
 
 ##iot-boundary
 
